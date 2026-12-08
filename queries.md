@@ -8,7 +8,10 @@
 
 ```sql
 -- Your Query Goes Here
-```
+```SELECT *
+FROM authors
+INNER JOIN books
+ON authors.id = books.author_id;
 
 <br>
 
@@ -16,7 +19,11 @@
 
 ```sql
 -- Your Query Goes Here
-```
+```SELECT *
+FROM authors
+Left JOIN books
+ON authors.id = books.author_id;
+ig
 
 <br>
 
@@ -24,7 +31,10 @@
 
 ```sql
 -- Your Query Goes Here
-```
+```SELECT *
+FROM authors
+RIGHT JOIN books
+ON authors.id = books.author_id;
 
 <br>
 
@@ -32,7 +42,10 @@
 
 ```sql
 -- Your Query Goes Here
-```
+```SELECT *
+FROM authors
+FULL JOIN books
+ON authors.id = books.author_id;
 
 <br>
 
@@ -50,7 +63,10 @@
 
 ```sql
 -- Your Query Goes Here
-```
+```SELECT *
+FROM publishers
+LEFT JOIN books
+ON publishers.id = books.publisher_id;
 
 <br>
 
@@ -58,7 +74,11 @@
 
 ```sql
 -- Your Query Goes Here
-```
+```SELECT *
+FROM publishers
+RIGHT JOIN books
+ON publishers.id = books.publisher_id;
+
 
 <br>
 
@@ -66,6 +86,12 @@
 
 ```sql
 -- Your Query Goes Here
-```
+```SELECT *
+FROM authors
+FULL JOIN books
+ON authors.id = books.author_id
+FULL JOIN publishers
+ON books.publisher_id=publishers.id;
+
 
 <br>
